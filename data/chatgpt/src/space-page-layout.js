@@ -120,10 +120,10 @@ export const __webpack_modules__ = {
             pageDocument: "PageDocument-xcjcX8",
             PageSnapshotCover: "PageSnapshotCover-C_r466",
             pageSnapshotCover: "PageSnapshotCover-C_r466",
-            PageDocumentCanvas: "PageDocumentCanvas-qNJLpk",
-            pageDocumentCanvas: "PageDocumentCanvas-qNJLpk",
             PageReadingWidthMeasure: "PageReadingWidthMeasure-ssFuf9",
             pageReadingWidthMeasure: "PageReadingWidthMeasure-ssFuf9",
+            PageDocumentCanvas: "PageDocumentCanvas-qNJLpk",
+            pageDocumentCanvas: "PageDocumentCanvas-qNJLpk",
             PageDocumentGrid: "PageDocumentGrid-dPPMDP",
             pageDocumentGrid: "PageDocumentGrid-dPPMDP",
             PageDocumentEnd: "PageDocumentEnd-x1pPbt",
@@ -674,7 +674,7 @@ export const __webpack_modules__ = {
         function h() {
             let a, b, c = (0, e.c)(2);
             return c[0] === Symbol.for("react.memo_cache_sentinel") ? (a = (0, d.jsx)("span", {
-                className: (0, f.b)(g.a.PageReadingWidthMeasure, "invisible absolute h-0 w-[min(100cqi,var(--page-default-reading-width))] overflow-clip"),
+                className: g.a.PageReadingWidthMeasure,
                 "data-page-comment-content-width": !0
             }), c[0] = a) : a = c[0], c[1] === Symbol.for("react.memo_cache_sentinel") ? (b = (0, d.jsxs)("span", {
                 "aria-hidden": !0,
@@ -682,7 +682,7 @@ export const __webpack_modules__ = {
                 children: [a, (0, d.jsx)("span", {
                     className: "@container relative block [inline-size:max(100cqi,var(--page-default-reading-width))]",
                     children: (0, d.jsx)("span", {
-                        className: (0, f.b)(g.a.PageReadingWidthMeasure, "invisible absolute h-0 w-[min(100cqi,var(--page-default-reading-width))] max-w-0 overflow-clip"),
+                        className: (0, f.b)(g.a.PageReadingWidthMeasure, "max-w-0"),
                         "data-page-comment-minimum-width": !0
                     })
                 })]
@@ -740,10 +740,10 @@ export const __webpack_modules__ = {
 };
 import {
     __webpack_require__ as a
-} from "./633146.de3f981156.js";
+} from "./633146.94b2200cc7.js";
 import * as b from "./680612.940c878201.js";
 a.C(b);
-import * as c from "./418851.f063eecd68.js";
+import * as c from "./418851.525233ead1.js";
 a.C(c);
 import * as d from "./109308.6f7ef1dfb7.js";
 a.C(d);
@@ -753,41 +753,41 @@ import * as f from "./257798.2c9808dc2d.js";
 a.C(f);
 import * as g from "./447351.879fb0271f.js";
 a.C(g);
-import * as h from "./617936.100e7e3b87.js";
+import * as h from "./617936.255fdc1f7b.js";
 a.C(h);
-import * as i from "./807489.4f5de65ce6.js";
+import * as i from "./807489.a2ad5d97c1.js";
 a.C(i);
 import * as j from "./337882.dd53aef429.js";
 a.C(j);
 import * as k from "./955979.da67fc9346.js";
 a.C(k);
-import * as l from "./646436.7523816f46.js";
+import * as l from "./646436.68ab2e901b.js";
 a.C(l);
-import * as m from "./7078.06fdb4b63f.js";
+import * as m from "./7078.398c456635.js";
 a.C(m);
-import * as n from "./200429.03e2aa5e85.js";
+import * as n from "./200429.9a7c937009.js";
 a.C(n);
-import * as o from "./698524.d1df5e85da.js";
+import * as o from "./698524.832ce6fbbc.js";
 a.C(o);
-import * as p from "./956483.541b00b099.js";
+import * as p from "./956483.59f5880cf8.js";
 a.C(p);
-import * as q from "./87162.0f58b44e50.js";
+import * as q from "./87162.2102e02c6c.js";
 a.C(q);
-import * as r from "./396705.92d2a93025.js";
+import * as r from "./396705.40d29b5fe4.js";
 a.C(r);
-import * as s from "./155568.ec2f311926.js";
+import * as s from "./155568.748e02045b.js";
 a.C(s);
 import * as t from "./731863.7089f3ce71.js";
 a.C(t);
-import * as u from "./767086.736386b2d3.js";
+import * as u from "./767086.c5959af7ba.js";
 a.C(u);
-import * as v from "./76629.060183bbe7.js";
+import * as v from "./76629.e621ea89a8.js";
 a.C(v);
 import * as w from "./226913.a95fa918ab.js";
 a.C(w);
 import * as x from "./227786.94f6703b35.js";
 a.C(x);
-import * as y from "./787702.94f8de71ea.js";
+import * as y from "./787702.413af18649.js";
 a.C(y);
 var z = a(a.s = "YC2Q"),
     A = z.a,
