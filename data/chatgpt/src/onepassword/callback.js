@@ -1,1 +1,9 @@
-export const __rspack_esm_ids=[636917];export const __webpack_modules__={qopa:(function(){})};import{__webpack_require__ as a}from"./633146.53d5540fd8.js";import*as b from"./636917.0bac3e008f.js";a.C(b),a(a.s="qopa");
+export const __rspack_esm_ids = [636917];
+export const __webpack_modules__ = {
+    qopa: (function() {})
+};
+import {
+    __webpack_require__ as a
+} from "./633146.53d5540fd8.js";
+import * as b from "./636917.0bac3e008f.js";
+a.C(b), a(a.s = "qopa");
